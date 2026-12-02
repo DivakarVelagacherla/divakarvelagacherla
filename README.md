@@ -21,7 +21,7 @@ Approach:     Understanding trade-offs over collecting tools
 📊 Current Stats
 ├─ Problems Solved: [N/A]
 ├─ Rank on LeetCode: [N/A]
-└─ Last Updated: Dec 01, 2026
+└─ Last Updated: Dec 02, 2026
 ```
 
 ---
